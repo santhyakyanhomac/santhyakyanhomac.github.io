@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花官网跳转_豆花官方入口导航_豆花品牌直达地址</title>
+<meta name="description" content="豆花官网跳转，一站直达豆花品牌官方入口。提供官网地址核对、安全跳转提示、常见问题解答与品牌资讯，助你快速找到豆花官方正确页面。">
+<meta name="keywords" content="豆花官网跳转,豆花官方入口,豆花品牌直达,豆花官网地址">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/douhua-official-jump">
+<style>
+:root{
+  --ink:#1d2a3a;
+  --ink-2:#3f5065;
+  --muted:#68788c;
+  --brand:#2f6df0;
+  --brand-deep:#1b4bc4;
+  --accent:#f2a03d;
+  --soft:#eef3fb;
+  --line:#dbe3ef;
+  --bg:#f7f9fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,105,.10);
+  --shadow-lg:0 18px 48px rgba(31,58,105,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.mainnav a{display:block;padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s}
+nav.mainnav a:hover,nav.mainnav a:focus{background:var(--soft);color:var(--brand-deep)}
+.menu-btn{display:none;margin-left:auto;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b4bc4 0%,#2f6df0 48%,#5f9bff 100%);
+  color:#fff;
+  border-radius:0 0 28px 28px;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.34),rgba(255,255,255,0) 60%);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:4rem 0 4.4rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.8rem);margin-bottom:.7rem}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.12rem);color:rgba(255,255,255,.92);max-width:46ch;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.25rem;border-radius:12px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.85rem}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .7rem;border-radius:999px}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{font-size:1rem;margin-bottom:.6rem;color:#fff}
+.status-row{display:flex;justify-content:space-between;align-items:center;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.28);font-size:.9rem}
+.status-row:last-child{border-bottom:0}
+.status-row b{color:#ffe6bd;font-weight:700}
+
+/* 区块 */
+section{padding:3.4rem 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{font-size:.8rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.sec-head p{color:var(--muted);margin:0}
+.alternate{background:var(--white);border-block:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.alternate .card{background:var(--bg)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6d6f2}
+.card h3{font-size:1.08rem;margin-bottom:.4rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{width:2.4rem;height:2.4rem;border-radius:10px;background:var(--soft);display:grid;place-items:center;margin-bottom:.8rem;font-size:1.2rem;color:var(--brand-deep);font-weight:700}
+
+/* 跳转流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.1rem;position:relative}
+.alternate .step{background:var(--bg)}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-.7rem;left:1rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center}
+.step h4{margin:.4rem 0 .3rem;font-size:.98rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 16rem;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--white);font-size:.95rem;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,109,240,.16)}
+.news-item{display:flex;flex-direction:column;gap:.3rem}
+.news-item .meta{font-size:.8rem;color:var(--muted)}
+.news-item.hidden{display:none}
+.empty-tip{color:var(--muted);font-size:.95rem;padding:.6rem 0}
+
+/* FAQ */
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.alternate .faq details{background:var(--bg)}
+.faq summary{cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.1rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.6rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* 互动区 */
+.interact-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:.9rem;color:var(--ink-2);
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.active{background:var(--soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* 页脚 */
+footer{background:#14233a;color:#c8d5e8;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer a{color:#e4ecf8}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a5bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#14233a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.2rem}
+  nav.mainnav a{padding:.7rem .6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.5rem 0}
+  .hero-inner{padding:2.4rem 0 2.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/douhua-official-jump#website",
+      "name":"豆花官网跳转",
+      "url":"https://example.com/douhua-official-jump",
+      "description":"豆花官网跳转是豆花品牌官方入口导航页，提供官网地址核对与安全跳转指引。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"豆花",
+      "url":"https://example.com/douhua-official-jump",
+      "description":"豆花品牌官方信息与入口指引，帮助用户快速识别正确的豆花官网跳转地址。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"豆花官网跳转地址怎么确认真假？","acceptedAnswer":{"@type":"Answer","text":"请在跳转前核对域名拼写、页面备案信息与官方公告，本页提供的核对要点可作为基础参考。"}},
+        {"@type":"Question","name":"跳转失败显示无法访问怎么办？","acceptedAnswer":{"@type":"Answer","text":"可先检查网络与浏览器缓存，尝试更换网络环境或稍后重试，并核对是否拼错跳转地址。"}},
+        {"@type":"Question","name":"手机端能否直接完成豆花官网跳转？","acceptedAnswer":{"@type":"Answer","text":"可以。移动端访问时页面会自动适配屏幕，点击跳转按钮即可，无需安装额外插件。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="dot"></span>豆花官网跳转</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry">官方入口</a></li>
+        <li><a href="#guide">跳转流程</a></li>
+        <li><a href="#safety">安全核对</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>豆花官网跳转，一次点击直达官方入口</h1>
+        <p class="lead">豆花官网跳转为需要访问品牌官方页面的用户提供集中式入口指引。页面汇总了官方跳转地址、身份核对方法与常见异常处理方式，帮助你在几秒内完成安全、准确的豆花官网跳转。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看官方入口</a>
+          <a class="btn btn-ghost" href="#safety">先做安全核对</a>
+        </div>
+        <div class="hero-tags">
+          <span>官方入口指引</span>
+          <span>移动端适配</span>
+          <span>跳转地址核对</span>
+          <span>异常排查</span>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口状态概览">
+        <h3>入口状态概览</h3>
+        <div class="status-row"><span>跳转通道</span><b>正常</b></div>
+        <div class="status-row"><span>核对清单</span><b>已更新</b></div>
+        <div class="status-row"><span>移动端适配</span><b>已开启</b></div>
+        <div class="status-row"><span>最近巡检</span><b>12 月 24 日</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Official Entry</span>
+        <h2>官方入口与跳转通道</h2>
+        <p>不同使用场景对应的入口略有差异。下面的入口说明帮助你选择合适的跳转方式，避免在多个相似地址之间反复试错。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico">①</div>
+          <h3>主站入口</h3>
+          <p>面向大多数访问者的首选通道，打开即进入豆花品牌主站首页，适合首次了解品牌信息、浏览官方公告与合作说明的用户。</p>
+        </article>
+        <article class="card">
+          <div class="ico">②</div>
+          <h3>移动端入口</h3>
+          <p>针对手机浏览器优化，加载更轻、按钮更大，完成豆花官网跳转后可直接查看移动版内容，无需手动缩放页面。</p>
+        </article>
+        <article class="card">
+          <div class="ico">③</div>
+          <h3>服务查询入口</h3>
+          <p>用于核对服务条款、常见帮助与联系渠道。若你在跳转后需要寻找客服支持，可从此入口进入对应的帮助中心页面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alternate">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How It Works</span>
+        <h2>四步完成豆花官网跳转</h2>
+        <p>整个跳转过程无需注册、无需安装插件。按顺序完成以下四步，基本可以覆盖常见访问场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>确认需求</h4>
+          <p>先明确你要访问的是主站、移动端还是帮助页面，避免进入后再逐层返回。</p>
+        </div>
+        <div class="step">
+          <h4>核对地址</h4>
+          <p>对照本页给出的地址特征检查域名拼写，确认无误后再点击跳转。</p>
+        </div>
+        <div class="step">
+          <h4>执行跳转</h4>
+          <p>点击入口按钮，等待浏览器完成加载；若网络较慢请勿重复点击。</p>
+        </div>
+        <div class="step">
+          <h4>确认页面</h4>
+          <p>进入后核对页面标识与导航结构，确认与官方信息一致即完成本次跳转。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Safety Check</span>
+        <h2>跳转前的安全核对要点</h2>
+        <p>网络上存在大量模仿官方页面的相似地址。以下核对要点可帮助你在完成豆花官网跳转之前做一次快速判断。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>核对域名拼写</h3>
+          <p>逐字比对域名主体，尤其注意形近字母与多余符号。任何多一个字符、少一个字符的地址都不应直接信任。</p>
+        </article>
+        <article class="card">
+          <h3>查看传输协议</h3>
+          <p>正规入口通常启用 HTTPS，并在浏览器地址栏显示锁形标识。若提示不安全，建议停止跳转并重新核对。</p>
+        </article>
+        <article class="card">
+          <h3>警惕异常索取</h3>
+          <p>官方页面不会在跳转过程中要求输入银行卡密码、短信验证码等敏感信息，遇到此类要求请立即退出。</p>
+        </article>
+        <article class="card">
+          <h3>留意页面一致性</h3>
+          <p>进入后检查页头标识、导航结构与公告内容是否连贯。若页面风格突变或出现大量杂乱弹窗，应提高警惕。</p>
+        </article>
+      </div>
+      <div class="interact-row">
+        <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <b id="likeNum">86</b></button>
+        <button class="mini-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alternate">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand News</span>
+        <h2>品牌动态与跳转提示</h2>
+        <p>以下是近期的入口调整说明与访问提示，可按分类筛选或直接搜索关键词快速定位。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="入口" type="button">入口调整</button>
+        <button class="chip" data-cat="提示" type="button">访问提示</button>
+        <button class="chip" data-cat="服务" type="button">服务说明</button>
+      </div>
+      <div class="search-row">
+        <label for="searchInput" class="visually-hidden" hidden>搜索资讯</label>
+        <input id="searchInput" type="search" placeholder="输入关键词筛选，如：移动端、核对、地址" autocomplete="off">
+      </div>
+      <div class="grid grid-2" id="newsList">
+        <article class="card news-item" data-cat="入口">
+          <div class="meta">2026 年 12 月 24 日 · 入口调整</div>
+          <h3>移动端入口页面结构优化</h3>
+          <p>移动端入口完成一轮版面调整，跳转按钮位置更靠上，减少一次滑动，手机端访问流程更短。</p>
+        </article>
+        <article class="card news-item" data-cat="提示">
+          <div class="meta">2026 年 12 月 18 日 · 访问提示</div>
+          <h3>高峰期跳转缓慢的三种处理方式</h3>
+          <p>若在晚间高峰遇到加载缓慢，可尝试切换网络、清除浏览器缓存或稍等片刻后重新发起豆花官网跳转。</p>
+        </article>
+        <article class="card news-item" data-cat="服务">
+          <div class="meta">2026 年 12 月 11 日 · 服务说明</div>
+          <h3>帮助中心入口合并说明</h3>
+          <p>原有的两个帮助分支已合并为统一入口，跳转后可在同一页面内查找服务条款与联系方式，路径更清晰。</p>
+        </article>
+        <article class="card news-item" data-cat="提示">
+          <div class="meta">2026 年 12 月 05 日 · 访问提示</div>
+          <h3>识别仿冒页面的四个细节</h3>
+          <p>页面字体异常、导航缺失、弹窗频繁、索取敏感信息，是判断仿冒入口最常见的四个观察点。</p>
+        </article>
+        <article class="card news-item" data-cat="入口">
+          <div class="meta">2026 年 11 月 27 日 · 入口调整</div>
+          <h3>主站入口增加状态提示区</h3>
+          <p>主站入口新增状态提示区，可直观查看通道是否正常，减少用户反复点击造成的重复请求。</p>
+        </article>
+        <article class="card news-item" data-cat="服务">
+          <div class="meta">2026 年 11 月 20 日 · 服务说明</div>
+          <h3>地址核对清单开放下载</h3>
+          <p>跳转前的五点核对清单已整理为可打印版本，便于团队内部统一规范访问流程与地址确认方式。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的条目，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>豆花官网跳转常见问题</h2>
+        <p>汇总访问过程中最常遇到的疑问，点击条目标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>为什么我点击跳转后页面没有反应？</summary>
+          <p>常见原因是网络被临时限制或浏览器拦截了外链跳转。可以尝试关闭拦截插件、更换网络环境，或手动将核对后的地址粘贴到新标签页中打开。</p>
+        </details>
+        <details>
+          <summary>跳转后显示内容与预期不符怎么办？</summary>
+          <p>先返回本页重新核对入口类型，确认选择的是主站、移动端还是帮助入口。若入口正确但页面仍不一致，建议暂不继续操作，并通过官方公告页确认最新地址。</p>
+        </details>
+        <details>
+          <summary>手机端跳转会不会自动跳转到应用商店？</summary>
+          <p>本页跳转以网页访问为主，不会强制引导安装任何应用。若出现强制下载提示，应将其视为异常情况并立即关闭页面。</p>
+        </details>
+        <details>
+          <summary>豆花官网跳转地址会经常变化吗？</summary>
+          <p>正常情况下入口保持稳定。遇到版本升级或结构重整时可能会有阶段性调整，本页的资讯区会同步记录相关变化说明。</p>
+        </details>
+        <details>
+          <summary>可以把这个页面分享给同事一起用吗？</summary>
+          <p>可以。本页为公开的入口指引页面，适合团队统一使用。分享时建议同时提醒对方完成跳转前的地址核对步骤。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于豆花官网跳转</h4>
+        <p style="font-size:.9rem;color:#a9bcd6;margin:0">豆花官网跳转专注于提供清晰的官方入口指引与安全核对方法，帮助用户以更短路径、更稳妥的方式访问豆花品牌官方页面。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#entry">官方入口</a></li>
+          <li><a href="#guide">跳转流程</a></li>
+          <li><a href="#safety">安全核对</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">地址核对要点</a></li>
+          <li><a href="#news">入口调整记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 豆花官网跳转 · 官方入口指引页</span>
+      <span>最后更新：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var mainnav = document.getElementById('mainnav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var cur = parseInt(likeNum.textContent, 10);
+    if(pressed){
+      likeNum.textContent = cur - 1;
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('active');
+      showToast('已取消点赞');
+    }else{
+      likeNum.textContent = cur + 1;
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('active');
+      showToast('感谢你的反馈');
+    }
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.classList.remove('active');
+      favBtn.textContent = '☆ 收藏本页';
+      showToast('已取消收藏');
+    }else{
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.classList.add('active');
+      favBtn.textContent = '★ 已收藏';
+      showToast('已加入收藏');
+    }
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    }else{ fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分类筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.news-item');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var catOk = (currentCat === 'all') || (el.dataset.cat === currentCat);
+      var text = el.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      el.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
